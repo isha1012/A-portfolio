@@ -38,7 +38,8 @@
 
 		
 			/* case study pages */
-			.cs { margin-bottom: 1em; }
+			.cs { margin-bottom: 4em; padding-bottom: 3em; border-bottom: solid 2px rgba(210, 215, 217, 0.75); }
+			.cs:last-of-type { border-bottom: 0; }
 			.cs .cs-meta { color: #4b44c4; font-weight: 600; margin-top: -1em; }
 			.cs h3 { margin-top: 1.5em; }
 			.cs figure { margin: 1.5em 0 2em 0; }
@@ -53,8 +54,20 @@
 			.cs-split { display: grid; gap: 1.5em; grid-template-columns: 1fr 2fr; align-items: start; }
 			.cs-outcome { background: #eef0f8; border-left: 4px solid #4b44c4; border-radius: 6px; padding: 1.25em 1.5em; margin-top: 1.5em; }
 			.cs-outcome p { margin: 0; }
-			.cs ul.actions { flex-wrap: wrap; }
+			.cs ul.actions { flex-wrap: wrap; margin-top: 1.5em; }
 			@media screen and (max-width: 480px) { .cs ul.actions li { width: 100%; } .cs ul.actions .button { width: 100%; } }
+			.posts article .cs-meta { color: #4b44c4; font-weight: 600; font-size: 0.9em; margin: -0.5em 0 1em 0; }
+			.posts article .cs-outcome { padding: 1em 1.25em; margin: 0 0 1.25em 0; font-size: 0.95em; }
+			.cs-more { margin: 0 0 1.5em 0; }
+			.cs-more summary { cursor: pointer; color: #4b44c4; font-weight: 600; list-style: none; }
+			.cs-more summary::-webkit-details-marker { display: none; }
+			.cs-more summary::after { content: " +"; }
+			.cs-more[open] summary::after { content: " \2212"; }
+			.cs-more h4 { margin: 1.25em 0 0.5em 0; }
+			.cs-more figure { margin: 1em 0; }
+			.cs-more figure img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 14px rgba(20, 22, 43, 0.12); }
+			.cs-more figcaption { font-size: 0.85em; color: #7f8399; margin-top: 0.5em; }
+			.posts article ul.actions { flex-wrap: wrap; }
 			.cs-jump { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.75em; }
 			.cs-jump li { padding: 0; }
 			@media screen and (max-width: 980px) { .cs-grid.four { grid-template-columns: repeat(2, 1fr); } .cs-split { grid-template-columns: 1fr; } }
@@ -90,158 +103,105 @@
 											<p>Web and Digital Team · Work-Integrated Learning placement · Fall 2026</p>
 										</header>
 										<p>During my placement with Bow Valley College's Web and Digital Team, I designed for real students, donors and staff across web, email and product. These four projects show how I take a brief, explore options, and design for both mobile and desktop.</p>
-										<ul class="actions cs-jump">
-											<li><a href="#bvc-central" class="button primary small">BVC Central</a></li>
-											<li><a href="#inspire" class="button small">Inspire Bow Valley</a></li>
-											<li><a href="#quiz-emails" class="button small">Quiz emails</a></li>
-											<li><a href="#business-edit" class="button small">The Business Edit</a></li>
-										</ul>
 									</div>
 									<span class="image object">
 										<img src="images/bvc/central-mobile-1.webp" alt="BVC Central redesign mobile screens" />
 									</span>
 								</section>
 
-								<section class="cs" id="bvc-central">
+								<section>
 									<header class="major">
-										<h2>BVC Central: Student Hub Redesign</h2>
+										<h2>Projects</h2>
 									</header>
-									<p class="cs-meta">UI/UX · Mobile and desktop · Figma</p>
-
-									<h3>The challenge</h3>
-									<p>BVC Central is the student hub inside Microsoft Teams. The current dashboard leads with large promotional cards, so the things students need every day, like courses, deadlines and key tools, aren't visible at first glance. Time-sensitive updates can sit below general promotions, and the desktop and mobile versions use different names for the same sections.</p>
-									<figure><a href="images/bvc/central-before.webp" target="_blank" rel="noopener" aria-label="Open full size: Current BVC Central dashboard on desktop and mobile"><img loading="lazy" src="images/bvc/central-before.webp" alt="Current BVC Central dashboard on desktop and mobile" /></a><figcaption>Before: the current BVC Central on desktop and mobile.</figcaption></figure>
-
-									<h3>My approach</h3>
-									<p>I redesigned the hub around what students need most often:</p>
-									<ul>
-										<li>A personal dashboard showing the current week, what's due, and program progress</li>
-										<li>One-click access to MyBVC, Brightspace, email, timetable and fees</li>
-										<li>Service alerts at the top, so important updates are never missed</li>
-										<li>The same navigation on every device: Dashboard, News, Resources and Calendar</li>
-									</ul>
-									<figure><div class="cs-scroll" tabindex="0"><a href="images/bvc/central-dashboard-desktop.webp" target="_blank" rel="noopener" aria-label="Open full size: Redesigned BVC Central desktop dashboard"><img loading="lazy" src="images/bvc/central-dashboard-desktop.webp" alt="Redesigned BVC Central desktop dashboard" /></a></div><figcaption>After: the redesigned desktop dashboard.</figcaption></figure>
-
-									<h3>Key feature: Plan your next step</h3>
-									<p>Students choose a goal, such as getting a job, transferring schools or switching programs, and get a clear checklist with their progress and who can help at each step.</p>
-									<figure><a href="images/bvc/central-next-step.webp" target="_blank" rel="noopener" aria-label="Open full size: Plan your next step feature with goal options and a step-by-step checklist"><img loading="lazy" src="images/bvc/central-next-step.webp" alt="Plan your next step feature with goal options and a step-by-step checklist" /></a></figure>
-
-									<h3>Designed for mobile</h3>
-									<figure><a href="images/bvc/central-mobile-1.webp" target="_blank" rel="noopener" aria-label="Open full size: Mobile screens: dashboard, program plan and key dates"><img loading="lazy" src="images/bvc/central-mobile-1.webp" alt="Mobile screens: dashboard, program plan and key dates" /></a></figure>
-									<figure><a href="images/bvc/central-mobile-2.webp" target="_blank" rel="noopener" aria-label="Open full size: Mobile screens: wellness and counselling, library, and careers"><img loading="lazy" src="images/bvc/central-mobile-2.webp" alt="Mobile screens: wellness and counselling, library, and careers" /></a></figure>
-
-									<h3>And for desktop</h3>
-									<div class="cs-grid">
-										<figure><a href="images/bvc/central-desktop-1.webp" target="_blank" rel="noopener" aria-label="Open full size: Desktop program plan page"><img loading="lazy" src="images/bvc/central-desktop-1.webp" alt="Desktop program plan page" /></a></figure>
-										<figure><a href="images/bvc/central-desktop-2.webp" target="_blank" rel="noopener" aria-label="Open full size: Desktop timetable page"><img loading="lazy" src="images/bvc/central-desktop-2.webp" alt="Desktop timetable page" /></a></figure>
-										<figure><a href="images/bvc/central-desktop-3.webp" target="_blank" rel="noopener" aria-label="Open full size: Desktop wellness and counselling page"><img loading="lazy" src="images/bvc/central-desktop-3.webp" alt="Desktop wellness and counselling page" /></a></figure>
-										<figure><a href="images/bvc/central-desktop-4.webp" target="_blank" rel="noopener" aria-label="Open full size: Desktop resources page"><img loading="lazy" src="images/bvc/central-desktop-4.webp" alt="Desktop resources page" /></a></figure>
+									<div class="posts">
+										<article id="bvc-central">
+											<a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=2-12173&amp;p=f&amp;t=4afdkTWJsB0PRyeh-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=2%3A358&amp;starting-point-node-id=2%3A12173" class="image" target="_blank" rel="noopener"><img loading="lazy" src="images/bvc/card-central.webp" alt="Redesigned BVC Central dashboard on desktop and mobile" /></a>
+											<h3>BVC Central: Student Hub Redesign</h3>
+											<p class="cs-meta">UI/UX · Mobile and desktop · Figma</p>
+											<p>A redesign of the student hub inside Microsoft Teams, built around what students need every day: what's due, key tools and their program progress.</p>
+											<div class="cs-outcome"><p><strong>Outcome:</strong> Approved by the team. I designed 28 screens and a clickable prototype, and I'm now building it in Webflow.</p></div>
+											<details class="cs-more">
+												<summary>Read the case study</summary>
+												<h4>The challenge</h4>
+												<p>The current dashboard leads with large promotional cards, so the things students need every day, like courses, deadlines and key tools, aren't visible at first glance. Time-sensitive updates can sit below general promotions, and the desktop and mobile versions use different names for the same sections.</p>
+												<figure><a href="images/bvc/central-before.webp" target="_blank" rel="noopener" aria-label="Open full size: Current BVC Central dashboard on desktop and mobile"><img loading="lazy" src="images/bvc/central-before.webp" alt="Current BVC Central dashboard on desktop and mobile" /></a><figcaption>Before: the current BVC Central on desktop and mobile.</figcaption></figure>
+												<h4>My approach</h4>
+												<ul>
+													<li>A personal dashboard showing the current week, what's due, and program progress</li>
+													<li>One-click access to MyBVC, Brightspace, email, timetable and fees</li>
+													<li>Service alerts at the top, so important updates are never missed</li>
+													<li>The same navigation on every device: Dashboard, News, Resources and Calendar</li>
+												</ul>
+												<h4>Key feature: Plan your next step</h4>
+												<p>Students choose a goal, such as getting a job, transferring schools or switching programs, and get a clear checklist with their progress and who can help at each step.</p>
+												<figure><a href="images/bvc/central-next-step.webp" target="_blank" rel="noopener" aria-label="Open full size: Plan your next step feature with goal options and a step-by-step checklist"><img loading="lazy" src="images/bvc/central-next-step.webp" alt="Plan your next step feature with goal options and a step-by-step checklist" /></a></figure>
+											</details>
+											<ul class="actions">
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=2-12173&amp;p=f&amp;t=4afdkTWJsB0PRyeh-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=2%3A358&amp;starting-point-node-id=2%3A12173" class="button primary" target="_blank" rel="noopener">Mobile prototype</a></li>
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-19121&amp;p=f&amp;t=RdLs87dvQV8W3Sb8-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=7%3A18969&amp;starting-point-node-id=7%3A19121" class="button" target="_blank" rel="noopener">Desktop prototype</a></li>
+											</ul>
+										</article>
+										<article id="inspire">
+											<a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=2-3318&amp;p=f&amp;t=YEel4Xgj5uvXUyD6-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=2%3A359" class="image" target="_blank" rel="noopener"><img loading="lazy" src="images/bvc/card-inspire.webp" alt="Inspire page design with gradient hero" /></a>
+											<h3>Inspire Bow Valley: Open Doors, Open Minds</h3>
+											<p class="cs-meta">Web design · Figma</p>
+											<p>A campaign page celebrating the impact of the Open Doors, Open Minds fundraising campaign through donor and alumni stories, while making it easy to give.</p>
+											<div class="cs-outcome"><p><strong>Outcome:</strong> The gradient version was chosen and endorsed by the team approving the redesign. It goes live at a later date.</p></div>
+											<details class="cs-more">
+												<summary>Read the case study</summary>
+												<h4>The challenge</h4>
+												<p>The page needed to share donor and alumni stories while making it easy to give, without feeling like a sales pitch.</p>
+												<h4>My approach</h4>
+												<p>The content team organized the page content in a low-fi mockup, and I was free to rethink the layout and visual design.</p>
+												<ul>
+													<li>Placed "Give Now" in the hero, mid-page and footer, so donors never scroll far to give</li>
+													<li>Ordered the page as a story: campaign message, featured story, impact numbers, alumni, then donors</li>
+													<li>Kept the campaign's existing hero image, as requested</li>
+													<li>Explored two hero treatments: a clean gradient and a photo overlay</li>
+												</ul>
+											</details>
+											<ul class="actions">
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=2-3318&amp;p=f&amp;t=YEel4Xgj5uvXUyD6-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=2%3A359" class="button primary" target="_blank" rel="noopener">Final design</a></li>
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-18563&amp;t=5uZNMLAeN5TTrhZs-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A18562" class="button" target="_blank" rel="noopener">Photo version</a></li>
+											</ul>
+										</article>
+										<article id="quiz-emails">
+											<a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-24286&amp;p=f&amp;t=YmWBeeRByG3n3dk0-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A24116" class="image" target="_blank" rel="noopener"><img loading="lazy" src="images/bvc/card-quiz.webp" alt="The four chosen follow-up email designs" /></a>
+											<h3>Course Charter Quiz: Follow-up Emails</h3>
+											<p class="cs-meta">Email design · Figma · ClickDimensions</p>
+											<p>Follow-up emails for students who complete the Course Charter Quiz, explaining their strengths, suggesting matching programs and guiding them to apply.</p>
+											<div class="cs-outcome"><p><strong>Outcome:</strong> The team chose four of my seven concepts, each now used for a different email. I built all four in ClickDimensions.</p></div>
+											<details class="cs-more">
+												<summary>Read the case study</summary>
+												<h4>The challenge</h4>
+												<p>Students who complete the quiz get a personality result, like "The Helper". The emails needed to explain their strengths, suggest programs, and lead to a clear next step.</p>
+												<h4>My approach</h4>
+												<p>Working from a design brief and the team's CRM best practices, I explored seven design directions, from bold gradients to clean card layouts and icon-based program lists. Each one follows the same flow: your strengths, careers that fit, programs to explore, then a clear "Apply now" step.</p>
+											</details>
+											<ul class="actions">
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-24286&amp;p=f&amp;t=YmWBeeRByG3n3dk0-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A24116" class="button primary" target="_blank" rel="noopener">Email 1</a></li>
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-24199&amp;t=QGrDiJHbfXINa04F-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A24115" class="button" target="_blank" rel="noopener">Email 2</a></li>
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-24117&amp;t=eIk8dCUhoGMirVoz-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A24114" class="button" target="_blank" rel="noopener">Email 3</a></li>
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=2-2600&amp;t=8AJEI31wLTNV1Bam-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=2%3A357" class="button" target="_blank" rel="noopener">Email 4</a></li>
+											</ul>
+										</article>
+										<article id="business-edit">
+											<a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-18769&amp;p=f&amp;t=xXmORKYXkIUUZYjt-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A18768" class="image" target="_blank" rel="noopener"><img loading="lazy" src="images/bvc/card-newsletter.webp" alt="The Business Edit newsletter on desktop and mobile" /></a>
+											<h3>The Business Edit: Chiu School of Business Newsletter</h3>
+											<p class="cs-meta">Email newsletter · Mobile and desktop</p>
+											<p>A newsletter that inspires future business students and guides them toward their next step.</p>
+											<div class="cs-outcome"><p><strong>Outcome:</strong> The Business Edit was chosen by the team as the newsletter design.</p></div>
+											<details class="cs-more">
+												<summary>Read the case study</summary>
+												<h4>My approach</h4>
+												<p>I designed two brand directions, one with the core Bow Valley College brand and one with the Chiu School of Business identity, then refined the final design for desktop and mobile. The layout opens with a question, "Where can business take you?", then builds trust with a student story and a career fact before showing programs, a 3-step path to apply, and upcoming events.</p>
+											</details>
+											<ul class="actions">
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-18769&amp;p=f&amp;t=xXmORKYXkIUUZYjt-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A18768" class="button primary" target="_blank" rel="noopener">Desktop design</a></li>
+												<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=3-17966&amp;p=f&amp;t=hfsVhIMQTcgWwc2p-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=2%3A356" class="button" target="_blank" rel="noopener">Mobile design</a></li>
+											</ul>
+										</article>
 									</div>
-
-									<div class="cs-outcome">
-										<p><strong>Outcome:</strong> I designed 28 screens across mobile and desktop, along with a clickable Figma prototype. The design was approved by the team, and I'm now moving into the next stage: building it in Webflow.</p>
-									</div>
-									<ul class="actions" style="margin-top:1.5em;">
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=2-12173&amp;p=f&amp;t=4afdkTWJsB0PRyeh-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=2%3A358&amp;starting-point-node-id=2%3A12173" class="button primary" target="_blank" rel="noopener">View mobile prototype</a></li>
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-19121&amp;p=f&amp;t=RdLs87dvQV8W3Sb8-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=7%3A18969&amp;starting-point-node-id=7%3A19121" class="button" target="_blank" rel="noopener">View desktop prototype</a></li>
-									</ul>
-								</section>
-
-								<section class="cs" id="inspire">
-									<header class="major">
-										<h2>Inspire Bow Valley: Open Doors, Open Minds</h2>
-									</header>
-									<p class="cs-meta">Web design · Figma</p>
-
-									<h3>The challenge</h3>
-									<p>Redesign the Inspire page to celebrate the impact of the Open Doors, Open Minds fundraising campaign. The page needed to share donor and alumni stories while making it easy to give, without feeling like a sales pitch.</p>
-
-									<h3>Starting point</h3>
-									<p>The content team organized the page content in a low-fi mockup. I was free to rethink the layout and visual design.</p>
-
-									<h3>My approach</h3>
-									<ul>
-										<li>Placed "Give Now" in the hero, mid-page and footer, so donors never scroll far to give</li>
-										<li>Ordered the page as a story: campaign message, featured story, impact numbers, alumni, then donors</li>
-										<li>Kept the campaign's existing hero image, as requested</li>
-										<li>Explored two hero treatments: a clean gradient and a photo overlay</li>
-									</ul>
-
-									<div class="cs-split">
-										<div>
-											<figure><div class="cs-scroll" tabindex="0"><a href="images/bvc/inspire-content-mockup.webp" target="_blank" rel="noopener" aria-label="Open full size: Low-fi content mockup of the Inspire page"><img loading="lazy" src="images/bvc/inspire-content-mockup.webp" alt="Low-fi content mockup of the Inspire page" /></a></div><figcaption>Starting point: content mockup by the content team.</figcaption></figure>
-											<figure><a href="images/bvc/inspire-alt-hero.webp" target="_blank" rel="noopener" aria-label="Open full size: Alternative Inspire hero with a photo overlay"><img loading="lazy" src="images/bvc/inspire-alt-hero.webp" alt="Alternative Inspire hero with a photo overlay" /></a><figcaption>An alternative I explored: photo overlay hero.</figcaption></figure>
-										</div>
-										<figure><div class="cs-scroll" tabindex="0"><a href="images/bvc/inspire-final.webp" target="_blank" rel="noopener" aria-label="Open full size: Final Inspire page design with gradient hero"><img loading="lazy" src="images/bvc/inspire-final.webp" alt="Final Inspire page design with gradient hero" /></a></div><figcaption>Final design: the chosen gradient version. Scroll to see the full page.</figcaption></figure>
-									</div>
-
-									<div class="cs-outcome">
-										<p><strong>Outcome:</strong> The gradient version was chosen and endorsed by the team responsible for approving the redesign. It's scheduled to go live at a later date.</p>
-									</div>
-									<ul class="actions" style="margin-top:1.5em;">
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=2-3318&amp;p=f&amp;t=YEel4Xgj5uvXUyD6-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=2%3A359" class="button primary" target="_blank" rel="noopener">View final design in Figma</a></li>
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-18563&amp;t=5uZNMLAeN5TTrhZs-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A18562" class="button" target="_blank" rel="noopener">View photo version</a></li>
-									</ul>
-								</section>
-
-								<section class="cs" id="quiz-emails">
-									<header class="major">
-										<h2>Course Charter Quiz: Follow-up Emails</h2>
-									</header>
-									<p class="cs-meta">Email design · Figma · ClickDimensions</p>
-
-									<h3>The challenge</h3>
-									<p>Students who complete the Course Charter Quiz get a personality result, like "The Helper". The follow-up emails needed to explain their strengths, suggest matching programs, and guide them to apply.</p>
-
-									<h3>My approach</h3>
-									<p>Working from a design brief and the team's CRM best practices, I explored seven design directions, from bold gradients to clean card layouts and icon-based program lists. Each one follows the same flow: your strengths, careers that fit, programs to explore, then a clear "Apply now" step.</p>
-
-									<h3>The four chosen designs</h3>
-									<div class="cs-grid four">
-										<figure><a href="images/bvc/quiz-10.webp" target="_blank" rel="noopener" aria-label="Open full size: Chosen email design with diagonal photo hero"><img loading="lazy" src="images/bvc/quiz-10.webp" alt="Chosen email design with diagonal photo hero" /></a></figure>
-										<figure><a href="images/bvc/quiz-11.webp" target="_blank" rel="noopener" aria-label="Open full size: Chosen email design with wave photo hero"><img loading="lazy" src="images/bvc/quiz-11.webp" alt="Chosen email design with wave photo hero" /></a></figure>
-										<figure><a href="images/bvc/quiz-12.webp" target="_blank" rel="noopener" aria-label="Open full size: Chosen email design with circle photo hero"><img loading="lazy" src="images/bvc/quiz-12.webp" alt="Chosen email design with circle photo hero" /></a></figure>
-										<figure><a href="images/bvc/quiz-17.webp" target="_blank" rel="noopener" aria-label="Open full size: Chosen email design with card layout"><img loading="lazy" src="images/bvc/quiz-17.webp" alt="Chosen email design with card layout" /></a></figure>
-									</div>
-
-									<h3>Early explorations</h3>
-									<div class="cs-grid three">
-										<figure><a href="images/bvc/quiz-9.webp" target="_blank" rel="noopener" aria-label="Open full size: Early email concept with purple gradient"><img loading="lazy" src="images/bvc/quiz-9.webp" alt="Early email concept with purple gradient" /></a></figure>
-										<figure><a href="images/bvc/quiz-13.webp" target="_blank" rel="noopener" aria-label="Open full size: Early email concept with gradient and book icon"><img loading="lazy" src="images/bvc/quiz-13.webp" alt="Early email concept with gradient and book icon" /></a></figure>
-										<figure><a href="images/bvc/quiz-14.webp" target="_blank" rel="noopener" aria-label="Open full size: Early email concept with orange dots and program icons"><img loading="lazy" src="images/bvc/quiz-14.webp" alt="Early email concept with orange dots and program icons" /></a></figure>
-									</div>
-
-									<div class="cs-outcome">
-										<p><strong>Outcome:</strong> The team chose four of my seven concepts, and each one is now used for a different email in the campaign, with its own content. I built all four in ClickDimensions.</p>
-									</div>
-									<ul class="actions" style="margin-top:1.5em;">
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-24286&amp;p=f&amp;t=YmWBeeRByG3n3dk0-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A24116" class="button primary" target="_blank" rel="noopener">View email 1 in Figma</a></li>
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-24199&amp;t=QGrDiJHbfXINa04F-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A24115" class="button" target="_blank" rel="noopener">View email 2 in Figma</a></li>
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-24117&amp;t=eIk8dCUhoGMirVoz-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A24114" class="button" target="_blank" rel="noopener">View email 3 in Figma</a></li>
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=2-2600&amp;t=8AJEI31wLTNV1Bam-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=2%3A357" class="button" target="_blank" rel="noopener">View email 4 in Figma</a></li>
-									</ul>
-								</section>
-
-								<section class="cs" id="business-edit">
-									<header class="major">
-										<h2>The Business Edit: Chiu School of Business Newsletter</h2>
-									</header>
-									<p class="cs-meta">Email newsletter · Mobile and desktop</p>
-
-									<h3>The challenge</h3>
-									<p>Create a newsletter that inspires future business students and guides them toward their next step.</p>
-
-									<h3>My approach</h3>
-									<p>I designed two brand directions, one with the core Bow Valley College brand and one with the Chiu School of Business identity, then refined the final design for desktop and mobile. The layout opens with a question, "Where can business take you?", then builds trust with a student story and a career fact before showing programs, a 3-step path to apply, and upcoming events.</p>
-									<figure><div class="cs-scroll" tabindex="0"><a href="images/bvc/business-edit.webp" target="_blank" rel="noopener" aria-label="Open full size: The Business Edit newsletter on desktop and mobile"><img loading="lazy" src="images/bvc/business-edit.webp" alt="The Business Edit newsletter on desktop and mobile" /></a></div><figcaption>Final design on desktop and mobile.</figcaption></figure>
-
-									<div class="cs-outcome">
-										<p><strong>Outcome:</strong> The Business Edit was chosen by the team as the newsletter design.</p>
-									</div>
-									<ul class="actions" style="margin-top:1.5em;">
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=7-18769&amp;p=f&amp;t=xXmORKYXkIUUZYjt-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=7%3A18768" class="button primary" target="_blank" rel="noopener">View desktop design in Figma</a></li>
-										<li><a href="https://www.figma.com/proto/OH6X5baNZMOfHvB5EwLfmO/Untitled?node-id=3-17966&amp;p=f&amp;t=hfsVhIMQTcgWwc2p-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=2%3A356" class="button" target="_blank" rel="noopener">View mobile design</a></li>
-									</ul>
 								</section>
 
 						</div>
