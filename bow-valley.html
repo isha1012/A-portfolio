@@ -17,19 +17,17 @@
 			<meta name="twitter:card" content="summary_large_image" />
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/plum.css" />
+		<script>(function(){var t='light';try{t=localStorage.getItem('pp-theme')||(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 		<style>
-			/* identity: one accent, navy ink, Manrope headings, Inter text */
-			body, input, select, textarea { color: #4a5068; }
-			a.button, .button { color: #4b44c4 !important; box-shadow: inset 0 0 0 2px #4b44c4 !important; }
-			a.button:hover, .button:hover { background-color: rgba(75, 68, 196, 0.08) !important; }
-			a.button.primary, .button.primary { background-color: #4b44c4 !important; color: #ffffff !important; box-shadow: none !important; }
-			a.button.primary:hover, .button.primary:hover { background-color: #3b35a8 !important; }
-			#header ul.icons li a { display: inline-block; min-width: 44px; min-height: 44px; line-height: 44px; text-align: center; border-bottom: 0; }
 			video { max-width: 100%; height: auto; }
 
 			/* project cards: every thumbnail shares one 3:2 frame */
-			.posts article .image, .posts article .video { display: block; width: 100%; aspect-ratio: 3 / 2; background: #eef0f8; border-radius: 6px; overflow: hidden; }
+			.posts article .image, .posts article .video { display: block; width: 100%; aspect-ratio: 3 / 2; background: var(--pp-tint-3); border-radius: 6px; overflow: hidden; }
 			.posts article .video { background: #14162b; }
 			.posts article .image img { display: block; width: 100%; height: 100%; object-fit: contain; background: transparent; }
 			.posts article .video video { width: 100%; height: 100%; max-width: none; object-fit: contain; }
@@ -40,11 +38,11 @@
 			/* case study pages */
 			.cs { margin-bottom: 4em; padding-bottom: 3em; border-bottom: solid 2px rgba(210, 215, 217, 0.75); }
 			.cs:last-of-type { border-bottom: 0; }
-			.cs .cs-meta { color: #4b44c4; font-weight: 600; margin-top: -1em; }
+			.cs .cs-meta { color: var(--pp-accent); font-weight: 600; margin-top: -1em; }
 			.cs h3 { margin-top: 1.5em; }
 			.cs figure { margin: 1.5em 0 2em 0; }
-			.cs figure img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 14px rgba(20, 22, 43, 0.12); background: #eef0f8; }
-			.cs figcaption { font-size: 0.85em; color: #7f8399; margin-top: 0.75em; }
+			.cs figure img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 14px rgba(20, 22, 43, 0.12); background: var(--pp-tint-3); }
+			.cs figcaption { font-size: 0.85em; color: var(--pp-muted); margin-top: 0.75em; }
 			.cs-grid { display: grid; gap: 1.25em; grid-template-columns: repeat(2, 1fr); }
 			.cs-grid.four { grid-template-columns: repeat(4, 1fr); }
 			.cs-grid.three { grid-template-columns: repeat(3, 1fr); }
@@ -52,21 +50,21 @@
 			.cs-scroll { max-height: 640px; overflow-y: auto; border-radius: 6px; box-shadow: 0 2px 14px rgba(20, 22, 43, 0.12); }
 			.cs-scroll img { box-shadow: none !important; border-radius: 0 !important; }
 			.cs-split { display: grid; gap: 1.5em; grid-template-columns: 1fr 2fr; align-items: start; }
-			.cs-outcome { background: #eef0f8; border-left: 4px solid #4b44c4; border-radius: 6px; padding: 1.25em 1.5em; margin-top: 1.5em; }
+			.cs-outcome { background: var(--pp-tint-3); border-left: 4px solid var(--pp-accent); border-radius: 6px; padding: 1.25em 1.5em; margin-top: 1.5em; }
 			.cs-outcome p { margin: 0; }
 			.cs ul.actions { flex-wrap: wrap; margin-top: 1.5em; }
 			@media screen and (max-width: 480px) { .cs ul.actions li { width: 100%; } .cs ul.actions .button { width: 100%; } }
-			.posts article .cs-meta { color: #4b44c4; font-weight: 600; font-size: 0.9em; margin: -0.5em 0 1em 0; }
+			.posts article .cs-meta { color: var(--pp-accent); font-weight: 600; font-size: 0.9em; margin: -0.5em 0 1em 0; }
 			.posts article .cs-outcome { padding: 1em 1.25em; margin: 0 0 1.25em 0; font-size: 0.95em; }
 			.cs-more { margin: 0 0 1.5em 0; }
-			.cs-more summary { cursor: pointer; color: #4b44c4; font-weight: 600; list-style: none; }
+			.cs-more summary { cursor: pointer; color: var(--pp-accent); font-weight: 600; list-style: none; }
 			.cs-more summary::-webkit-details-marker { display: none; }
 			.cs-more summary::after { content: " +"; }
 			.cs-more[open] summary::after { content: " \2212"; }
 			.cs-more h4 { margin: 1.25em 0 0.5em 0; }
 			.cs-more figure { margin: 1em 0; }
 			.cs-more figure img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 2px 14px rgba(20, 22, 43, 0.12); }
-			.cs-more figcaption { font-size: 0.85em; color: #7f8399; margin-top: 0.5em; }
+			.cs-more figcaption { font-size: 0.85em; color: var(--pp-muted); margin-top: 0.5em; }
 			.posts article ul.actions { flex-wrap: wrap; }
 			@media screen and (max-width: 736px) { .posts article ul.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75em; margin-left: 0; } .posts article ul.actions li { padding: 0; width: auto; } .posts article ul.actions .button { width: 100%; padding: 0 0.5em; font-size: 0.7em; white-space: nowrap; } }
 			.cs-jump { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.75em; }
@@ -75,23 +73,24 @@
 			@media screen and (max-width: 736px) { .cs-grid, .cs-grid.three { grid-template-columns: 1fr; } .cs-grid.four { grid-template-columns: repeat(2, 1fr); } .cs-scroll { max-height: 480px; } }
 </style>
 	</head>
-	<body class="is-preload">
+	<body class="is-preload pp-inner">
+		<a class="pp-skip" href="#main">Skip to content</a>
 
 		<!-- Wrapper -->
 			<div id="wrapper">
 
 				<!-- Main -->
-					<div id="main">
+					<div id="main" role="main" tabindex="-1">
 						<div class="inner">
 
 							<!-- Header -->
 								<header id="header">
-									<a href="index.html" class="logo"><strong>FEHINTOLA </strong> AISHAT</a>
+									<a href="index.html" class="logo"><strong>Fehintola Aishat</strong> · Portfolio</a>
 									<ul class="icons">
 										<!-- <li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li> -->
-										<li><a href="mailto:fehintolaaisha@gmail.com"><i class="fas fa-envelope" style="color:gray;"></i></a></li>
-										<li><a href="https://www.linkedin.com/in/aisha-fehintola-208821273" class="icon brands fa-linkedin" target="_blank" rel="noopener"><span class="label">linkedin</span></a></li>
-										<li> <a href="tel:+13685990811"><i class="fas fa-phone" style="color:gray;" ></i></a></li>
+										<li><a href="mailto:fehintolaaisha@gmail.com" aria-label="Email Fehintola"><i aria-hidden="true" class="fas fa-envelope" style="color:gray;"></i></a></li>
+										<li><a href="https://www.linkedin.com/in/aisha-fehintola-208821273" aria-label="LinkedIn (opens in a new tab)" class="icon brands fa-linkedin" target="_blank" rel="noopener"><span class="label">linkedin</span></a></li>
+										<li> <a href="tel:+13685990811" aria-label="Call Fehintola"><i aria-hidden="true" class="fas fa-phone" style="color:gray;" ></i></a></li>
 										<!-- <li><a href="#" class="icon brands fa-medium-m"><span class="label">Medium</span></a></li> -->
 									</ul>
 								</header>
@@ -110,7 +109,7 @@
 									</span>
 								</section>
 
-								<section>
+								<section class="pp-reveal">
 									<header class="major">
 										<h2>My Projects</h2>
 									</header>
@@ -205,11 +204,27 @@
 									</div>
 								</section>
 
+
+							<!-- Next page -->
+								<section class="pp-reveal">
+									<div class="pp-next">
+										<a href="figma.html" class="pp-next-card"><span>Next page</span><strong>UI/UX &amp; Product Design →</strong></a>
+									</div>
+									<footer class="pp-footer">
+										<p>© 2026 Fehintola Aishat · Designed &amp; built by me</p>
+										<nav aria-label="Footer">
+											<a href="index.html">Homepage</a>
+											<a href="https://www.linkedin.com/in/aisha-fehintola-208821273" target="_blank" rel="noopener">LinkedIn</a>
+											<a href="mailto:fehintolaaisha@gmail.com">Email</a>
+										</nav>
+									</footer>
+								</section>
+
 						</div>
 					</div>
 
 				<!-- Sidebar -->
-					<div id="sidebar">
+					<div id="sidebar" role="complementary" aria-label="Site menu and contact">
 						<div class="inner">
 
 							<!-- Menu -->
@@ -226,68 +241,18 @@
 										<li><a href="motion.html">Motion &amp; Video</a></li>
 										<li><a href="generic.html">About </a></li>
 										<li><a href="Fehintola-Aishat-Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
-										<!-- <li><a href="elements.html">Elements</a></li>
-										<li>
-											<span class="opener">Submenu</span>
-											<ul>
-												<li><a href="#">Lorem Dolor</a></li>
-												<li><a href="#">Ipsum Adipiscing</a></li>
-												<li><a href="#">Tempus Magna</a></li>
-												<li><a href="#">Feugiat Veroeros</a></li>
-											</ul>
-										</li>
-										<li><a href="#">Etiam Dolore</a></li>
-										<li><a href="#">Adipiscing</a></li>
-										<li>
-											<span class="opener">Another Submenu</span>
-											<ul>
-												<li><a href="#">Lorem Dolor</a></li>
-												<li><a href="#">Ipsum Adipiscing</a></li>
-												<li><a href="#">Tempus Magna</a></li>
-												<li><a href="#">Feugiat Veroeros</a></li>
-											</ul>
-										</li>
-										<li><a href="#">Maximus Erat</a></li>
-										<li><a href="#">Sapien Mauris</a></li>
-										<li><a href="#">Amet Lacinia</a></li> -->
 									</ul>
 								</nav>
 
-							<!-- Section -->
-								<!-- <section>
-									<header class="major">
-										<h2>Ante interdum</h2>
-									</header>
-									<div class="mini-posts">
-										<article>
-											<a href="#" class="image"><img loading="lazy" src="images/pic07.jpg" alt="" /></a>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore aliquam.</p>
-										</article>
-										<article>
-											<a href="#" class="image"><img loading="lazy" src="images/pic08.jpg" alt="" /></a>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore aliquam.</p>
-										</article>
-										<article>
-											<a href="#" class="image"><img loading="lazy" src="images/pic09.jpg" alt="" /></a>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore aliquam.</p>
-										</article>
-									</div>
-									<ul class="actions">
-										<li><a href="#" class="button">More</a></li>
-									</ul>
-								</section> -->
 
 							<!-- Section -->
-								<section>
+								<section class="pp-reveal">
 									<header class="major">
 										<h2>Get in touch</h2>
 									</header>
-									<!-- <p>Sed varius enim lorem ullamcorper dolore aliquam aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore. Proin sed aliquam facilisis ante interdum. Sed nulla amet lorem feugiat tempus aliquam.</p> -->
 									<ul class="contact">
 										<li class="icon solid fa-envelope"><a href="mailto:fehintolaaisha@gmail.com">fehintolaaisha@gmail.com</a></li>
 										<li class="icon solid fa-phone">(368) 599-0811</li>
-										<!-- <li class="icon solid fa-home">1234 Somewhere Road #8254<br />
-										Nashville, TN 00000-0000</li> -->
 									</ul>
 								</section>
 
@@ -307,6 +272,7 @@
 			<script src="assets/js/breakpoints.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script src="assets/js/plum.js"></script>
 
 	</body>
 </html>
