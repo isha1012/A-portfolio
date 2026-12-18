@@ -450,6 +450,7 @@ html[data-theme="dark"] .pp-inner #banner .content header p { color: var(--pp-ye
 .pp-inner #banner .content > p { font-size: 1.05em; line-height: 1.7; max-width: 36em; }
 .pp-inner #banner .image.object {
 	position: relative; isolation: isolate; display: block; background: none !important; padding: 0 !important;
+	height: auto !important; min-height: 0 !important; max-height: none !important;
 }
 /* same layering as the homepage reel: real elements, circle z 0, card z 1 */
 .pp-inner #banner .image.object .pp-sun-deco {
