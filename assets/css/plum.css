@@ -308,7 +308,7 @@ html[data-theme="dark"] .pp-sec-head h2::before { background: var(--pp-yellow); 
 .pp-sec-head p { margin: 0; text-transform: none; letter-spacing: 0; font-size: 1em; font-family: var(--pp-body); color: var(--pp-muted); }
 
 /* What I do cards */
-.pp-grid { display: grid; gap: 1.1em; grid-template-columns: repeat(auto-fit, minmax(17em, 1fr)); }
+.pp-grid { display: grid; gap: 1.1em; grid-template-columns: repeat(auto-fit, minmax(max(17em, 30%), 1fr)); }
 .pp-card {
 	position: relative; border-radius: 20px; padding: 1.6em; display: flex; flex-direction: column; gap: .5em;
 	transition: transform .25s ease, box-shadow .25s ease; border-bottom: 0; color: inherit;
@@ -448,17 +448,20 @@ html[data-theme="dark"] .pp-contact p { color: var(--pp-muted); }
 }
 html[data-theme="dark"] .pp-inner #banner .content header p { color: var(--pp-yellow); }
 .pp-inner #banner .content > p { font-size: 1.05em; line-height: 1.7; max-width: 36em; }
-.pp-inner #banner .image.object { position: relative; }
+.pp-inner #banner .image.object {
+	position: relative; isolation: isolate; display: block; padding: 12px; box-sizing: border-box;
+	border-radius: 24px; background: var(--pp-surface); box-shadow: 0 20px 40px var(--pp-shadow);
+}
 .pp-inner #banner .image.object::before {
 	content: ""; position: absolute; right: -22px; top: -26px; width: 120px; height: 120px; border-radius: 50%;
-	background: var(--pp-yellow); z-index: 0;
+	background: var(--pp-yellow); z-index: -1;
 }
+html[data-theme="dark"] .pp-inner #banner .image.object { border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
 html[data-theme="dark"] .pp-inner #banner .image.object::before { background: #B98AD9; opacity: .8; }
 .pp-inner #banner .image.object img {
-	position: relative; z-index: 1; border-radius: 24px; background: var(--pp-surface) !important;
-	box-shadow: 0 20px 40px var(--pp-shadow); padding: 12px; box-sizing: border-box;
+	display: block; position: static; width: 100%; padding: 0 !important; border: 0 !important; border-radius: 14px;
+	box-shadow: none; background: transparent !important;
 }
-html[data-theme="dark"] .pp-inner #banner .image.object img { border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
 
 /* Section headings */
 .pp-inner header.major { margin-bottom: 2em; }
@@ -554,3 +557,10 @@ html[data-theme="dark"] .pp-next-card strong { color: var(--pp-ink); }
 @media (prefers-reduced-motion: reduce) {
 	.pp-inner .posts article:hover, .pp-inner .posts article:hover .image img, .pp-next-card:hover { transform: none !important; }
 }
+
+/* Taller page banners */
+.pp-inner #banner .image.object img { height: 430px !important; object-fit: cover !important; object-position: center; }
+.pp-inner #banner .image.object img[src*="greengrub"] { object-position: 30% center; }
+.pp-inner #banner .image.object img[src*="samples"] { object-position: 100% center; }
+@media screen and (max-width: 980px) { .pp-inner #banner .image.object img { height: 380px !important; } }
+@media screen and (max-width: 480px) { .pp-inner #banner .image.object img { height: 300px !important; } }
