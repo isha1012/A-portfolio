@@ -449,21 +449,21 @@ html[data-theme="dark"] .pp-contact p { color: var(--pp-muted); }
 html[data-theme="dark"] .pp-inner #banner .content header p { color: var(--pp-yellow); }
 .pp-inner #banner .content > p { font-size: 1.05em; line-height: 1.7; max-width: 36em; }
 .pp-inner #banner .image.object {
-	position: relative; isolation: isolate; display: block; padding: 12px; box-sizing: border-box; background: none !important;
+	position: relative; isolation: isolate; display: block; background: none !important; padding: 0 !important;
 }
-/* layer 0: circle, layer 1: card, layer 2: image (positive z-index only, for Safari) */
-.pp-inner #banner .image.object::before {
-	content: ""; position: absolute; right: -22px; top: -26px; width: 120px; height: 120px; border-radius: 50%;
+/* same layering as the homepage reel: real elements, circle z 0, card z 1 */
+.pp-inner #banner .image.object .pp-sun-deco {
+	position: absolute; right: -22px; top: -26px; width: 120px; height: 120px; border-radius: 50%;
 	background: var(--pp-yellow); z-index: 0;
 }
-.pp-inner #banner .image.object::after {
-	content: ""; position: absolute; inset: 0; border-radius: 24px; background: var(--pp-surface);
-	box-shadow: 0 20px 40px var(--pp-shadow); z-index: 1;
+html[data-theme="dark"] .pp-inner #banner .image.object .pp-sun-deco { background: #B98AD9; opacity: .8; }
+.pp-inner #banner .pp-banner-card {
+	position: relative; z-index: 1; display: block; padding: 12px; border-radius: 24px;
+	background: var(--pp-surface); box-shadow: 0 20px 40px var(--pp-shadow);
 }
-html[data-theme="dark"] .pp-inner #banner .image.object::after { border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
-html[data-theme="dark"] .pp-inner #banner .image.object::before { background: #B98AD9; opacity: .8; }
+html[data-theme="dark"] .pp-inner #banner .pp-banner-card { background: #2A1A33; border: 1px solid rgba(255,255,255,.14); }
 .pp-inner #banner .image.object img {
-	display: block; position: relative; z-index: 2; width: 100%; padding: 0 !important; border: 0 !important; border-radius: 14px;
+	display: block; width: 100%; padding: 0 !important; border: 0 !important; border-radius: 14px;
 	box-shadow: none; background: transparent !important;
 }
 
