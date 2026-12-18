@@ -567,6 +567,7 @@ html[data-theme="dark"] .pp-next-card strong { color: var(--pp-ink); }
 .pp-inner #banner .image.object img { height: 430px !important; object-fit: cover !important; object-position: center; }
 .pp-inner #banner .image.object img[src*="greengrub"] { object-position: 30% center; }
 .pp-inner #banner .image.object img[src*="samples"] { object-position: 100% center; }
+.pp-inner #banner .image.object img[src*="wheel"] { object-position: left center; }
 @media screen and (max-width: 980px) { .pp-inner #banner .image.object img { height: 380px !important; } }
 @media screen and (max-width: 480px) { .pp-inner #banner .image.object img { height: 300px !important; } }
 @media screen and (max-width: 736px) { .pp-inner #banner .image.object img[src*="greengrub"] { object-fit: contain !important; background: #fff !important; } }
