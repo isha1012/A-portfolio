@@ -421,7 +421,7 @@ html[data-theme="dark"] .pp-contact p { color: var(--pp-muted); }
 #main:focus { outline: none; }
 
 /* =========================================================
-   Inner pages (case studies, About) — matches the homepage
+   Inner pages (case studies, About) - matches the homepage
    ========================================================= */
 .pp-inner #main > .inner > section {
 	border-top: 1px solid var(--pp-band-line);
